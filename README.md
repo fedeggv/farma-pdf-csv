@@ -65,7 +65,7 @@ pip install pyinstaller
 ### Build the Executable
 
 ```bash
-pyinstaller --onefile --windowed --name ConversorFarmacia main.py
+pyinstaller --onefile --noconsole --name "PautaPdfCsv" --icon "assets/icon.ico" --add-data "assets/splash.png;assets" main.py
 ```
 
 This will create:
@@ -78,7 +78,7 @@ This will create:
 If you already have a `.spec` file:
 
 ```bash
-pyinstaller ConversorFarmacia.spec
+pyinstaller PautaPdfCsv.spec
 ```
 
 ### Options Explained
